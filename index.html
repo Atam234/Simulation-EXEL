@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<title>Tindahan sa Excel</title>
+<meta name="claude:search" content="Larong nagtuturo ng Excel sa Tagalog. Nagpapatakbo ang manlalaro ng sari-sari store sa isang gumaganang spreadsheet na may formula bar, ribbon, AutoFill, chart at filter, sa 13 misyon mula cell hanggang XLOOKUP. Excel simulator, Excel tutorial game, spreadsheet practice.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Figtree:wght@400;600;700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="ttl">
+    <h1>Tindahan sa Excel</h1>
+    <p>Patakbuhin ang tindahan ni Aling Nena. Matututunan mo ang Excel habang nilulutas ang totoong problema.</p>
+    <p class="lvl"><b id="level"></b> <span id="stars"></span></p>
+  </div>
+  <svg id="store" viewBox="0 0 560 190" role="img" aria-label="Sari-sari store na napupuno ng paninda habang natatapos ang mga misyon"></svg>
+</header>
+<nav id="days" class="scroll" aria-label="Mga misyon"></nav>
+<main>
+  <section id="mission" aria-live="polite"><p id="boot">Binubuksan ang tindahan...</p></section>
+  <section id="xl" aria-label="Spreadsheet">
+    <div class="bar"><b id="book">Tindahan.xlsx</b><button type="button" id="save">I-download (.xlsx)</button></div>
+    <div id="ribbon"></div>
+    <div id="fbar">
+      <input id="namebox" aria-label="Name Box" autocomplete="off" spellcheck="false">
+      <button type="button" id="rangebtn" aria-pressed="false">Range</button>
+      <button type="button" id="no" aria-label="Kanselahin">✕</button><button type="button" id="ok" aria-label="Tanggapin">✓</button><button type="button" id="insfx" aria-label="Insert Function"><i>fx</i></button>
+      <input id="fx" aria-label="Formula bar" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+    </div>
+    <div id="gridwrap" tabindex="0" aria-label="Mga cell. Gamitin ang mga arrow key.">
+      <table id="grid"></table>
+      <div id="refs"></div><div id="selbox"><i id="handle"></i></div><div id="actbox"></div><div id="clipbox" hidden></div><div id="fillbox" hidden></div>
+      <div id="errtip" hidden></div>
+      <div id="chartbox" hidden><div id="charthead"><b id="charttitle"></b><button type="button" id="chartdel" aria-label="Burahin ang chart">✕</button></div><div class="cv"><canvas id="chart"></canvas></div></div>
+      <input id="ed" aria-label="I-edit ang cell" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" hidden>
+    </div>
+    <div class="foot"><span id="tabname">Sheet1</span><span id="mode">Ready</span><span id="status"></span></div>
+    <div id="assist" hidden></div><div id="pop" hidden></div><div id="toast" role="status" hidden></div>
+    <span id="live" class="sr" aria-live="polite"></span>
+  </section>
+</main>
+<section class="ref">
+  <h2>Kodigo ng tindahan</h2>
+  <div class="two">
+    <div><h3>Mga function na magagamit mo</h3><input id="fq" type="search" placeholder="Hanapin, hal. average" aria-label="Hanapin ang function"><dl id="fl"></dl></div>
+    <div>
+      <h3>Kapag may lumabas na error</h3><dl id="el"></dl>
+      <h3>Mga shortcut na gumagana rito at sa Excel</h3><dl id="kl"></dl>
+    </div>
+  </div>
+</section>
+<section class="real">
+  <h2>Ano ang totoo rito, at ano ang hindi</h2>
+  <ul>
+    <li><b>Totoong kuwenta.</b> <a href="https://hyperformula.handsontable.com/">HyperFormula</a> ang nagpapatakbo ng mga formula. Open source itong spreadsheet engine, kaya hindi nakahanda ang mga sagot.</li>
+    <li><b>Totoong chart.</b> <a href="https://www.chartjs.org/">Chart.js</a> ang gumuguhit mula sa data mo.</li>
+    <li><b>Totoong Excel file.</b> Gumagawa ang <a href="https://github.com/exceljs/exceljs">ExcelJS</a> ng .xlsx na may gumaganang formula. Hindi kasama ang chart sa download.</li>
+    <li><b>Simulation lang.</b> Hindi ito gawa ng Microsoft at wala rito ang lahat ng feature ng Excel. Halimbawa lang ang mga pangalan at presyo.</li>
+  </ul>
+  <p>Opisyal na gabay ng Microsoft: <a href="https://support.microsoft.com/en-us/excel/excel-functions-by-category">lahat ng function</a>, <a href="https://support.microsoft.com/en-us/excel/functions/sumif-function">SUMIF</a>, <a href="https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f">mga shortcut</a>.</p>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/hyperformula@3.0.1/dist/hyperformula.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.js"></script>
+<script src="js/sheet.js"></script>
+<script src="js/missions.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
